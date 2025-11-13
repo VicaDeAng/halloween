@@ -1,0 +1,63 @@
+body{
+background-color: black;
+}
+header {
+  background-color: orange;
+  height: 200px;
+ display: flex;
+ justify-content: center;
+}
+.halloweenzdj {
+   align-self: center;
+  text-align: center;
+}
+.naglowek {
+      width: 400px;        
+      height: 300px;   
+      display: inline-block;
+    }
+details summary {
+    cursor: pointer;
+    padding: 10px 20px;
+    background: rgb(221, 154, 30);
+    color: white;
+    border-radius: 6px;
+    width: fit-content;
+    font-size: 16px;
+    font-family: "Caveat", cursive;
+    user-select: none;
+}
+
+details[open] summary {
+    background: rgb(221, 154, 30);
+}
+
+details p {
+    margin: 10px 0;
+    padding: 10px;
+    background: #f1f1f1;
+    border-radius: 6px;
+}
+button{
+   cursor: pointer;
+    padding: 10px 20px;
+    background: rgb(221, 154, 30);
+    color: white;
+    border-radius: 6px;
+    width: fit-content;
+    font-size: 16px;
+    font-family: "Caveat", cursive;
+    user-select: none;
+}
+    .zdjecia {
+      display: flex;    
+      gap: 10px;         
+    }
+
+    .zdjecia img {
+      width: 200px;        
+      height: 150px;      
+      object-fit: cover;   
+      border: 2px solid #ccc;
+      border-radius: 5px;
+    }

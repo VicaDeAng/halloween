@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halloween</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lacquer&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="halloween.css">
+</head>
+<body>
+    <header>
+    <div class="halloweenzdj">
+    <img class="naglowek" src="nagłowek.png" alt="zdjecie">
+    </div>
+    </header>
+    <br>
+    <details class="definicja">
+    <summary>Co to Halloween?</summary>
+    <p>Halloween to święto obchodzone 31 października, 
+        którego korzenie sięgają staroceltyckiego obrzędu Samhain,
+         symbolizującego koniec lata i przejście do ciemniejszej części roku. 
+         W dawnych wierzeniach wierzono, że w tę noc zaciera się granica między
+          światem żywych a umarłych, co umożliwia duchom swobodne przemieszczanie się.
+          Tradycją stało się przebieranie w kostiumy, najczęściej inspirowane motywami grozy, 
+          dekorowanie domów oraz wykonywanie lampionów z wydrążonych dyni. </p>
+</details>
+ 
+<br>
+<button onclick="img=document.getElementById('img1'); img.style.display = (img.style.display==='none' || img.style.display==='') ? 'block' : 'none';">Cukierek</button>
+<button onclick="img=document.getElementById('img2'); img.style.display = (img.style.display==='none' || img.style.display==='') ? 'block' : 'none';">Psikus</button>
+
+<br><br>
+<div class="zdjecia">
+<img id="img1" src="cukierek.jpg" style="display:none">
+<img id="img2" src="psikus.jpg" style="display:none">
+</div>
+</body>
+</html>
